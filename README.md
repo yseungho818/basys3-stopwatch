@@ -2,8 +2,7 @@
 
 A digital stopwatch designed in SystemVerilog and running on a Digilent Basys 3 (AMD Artix-7) FPGA. It counts in hundredths of a second on the 4-digit 7-segment display, with debounced start/stop and reset buttons, and is verified with self-checking testbenches.
 
-<!-- Add your demo GIF here once recorded: -->
-<!-- ![Demo](docs/demo.gif) -->
+![Demo](docs/demo.gif)
 
 ## Features
 
