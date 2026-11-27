@@ -58,15 +58,13 @@ Timing parameters (`DIVIDE`, `STABLE_CYCLES`) are reduced in simulation so tests
 
 ## Results
 
-<!-- TODO: fill in from Vivado (Open Implemented Design > Report Utilization / Report Timing Summary) -->
-
 | Metric | Value |
 |---|---|
 | Target device | Artix-7 XC7A35T (Basys 3) |
 | Clock | 100 MHz |
-| LUTs | TODO |
-| Flip-flops | TODO |
-| Timing (WNS) | TODO |
+| LUTs | 50 / 20,800 (0.24%) |
+| Flip-flops | 105 / 41,600 (0.25%) |
+| Timing (WNS) | +5.725 ns, timing met with no failing endpoints |
 
 ## Build
 
